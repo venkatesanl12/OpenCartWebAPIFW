@@ -22,12 +22,14 @@ export default defineConfig({
     ? [
       ["blob",{outputDir: "blob-report"}],
       ["html", { outputFolder: "reports/html-report", open: "never" }],
+      ['json', { outputFile: 'test-results/results.json' }],
       ["allure-playwright", { outputFolder: "allure-results", suiteTitle: true }],
     ]
     : [
       ["blob",{outputDir: "blob-report"}],
       ["list"],
       ["html", { outputFolder: "reports/html-report", open: "never" }],
+      ['json', { outputFile: 'test-results/results.json' }],
       ["allure-playwright", { outputFolder: "allure-results", suiteTitle: true }],
     ],
 
